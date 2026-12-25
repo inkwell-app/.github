@@ -4,7 +4,7 @@
     <img src="https://www.inkwell.software/logo/icon-color.svg" width="96" height="96" alt="Inkwell" />
   </a>
   <h1>Inkwell</h1>
-  <p><strong>The IDE for writers</strong></p>
+  <p><strong>AI-native writing software. Try it. Keep what works.</strong></p>
   <p>
     Version control and reviewable AI for screenwriting and structured documents.<br/>
     Documents as structured data — not dead pages.
@@ -38,7 +38,7 @@
           <img src="https://img.shields.io/badge/Available_now-34d399?style=flat-square&labelColor=0c1222" alt="Available now" />
         </p>
         <p>
-          <strong>The screenwriter’s IDE.</strong><br/>
+          <strong>Screenwriting software that replaces Word and Final Draft.</strong><br/>
           Fountain-native drafting, Final Draft (FDX) import/export, and industry formatting — plus save points, draft lines, and screenplay-aware AI skills that propose edits you accept or reject.
         </p>
         <p>
